@@ -1,5 +1,3 @@
-# Retrieval-Augmented-Generation-Pipeline---PlayBook
-
 # Environment Setup
 
 ## Setting up VENV files
